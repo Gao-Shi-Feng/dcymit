@@ -8,6 +8,9 @@
 
 自推出以来，洞察眼 MIT 系统已服务全国超 10000 家企业客户，为超过 200 万台终端提供安全保障，广泛应用于政府、金融、军工、教育、医疗、制造等多个行业。
 
+<img width="396" height="396" alt="image" src="https://github.com/user-attachments/assets/f2cb3276-997c-453d-8eed-c071d939f293" />
+
+获取软件试用
 
 ## 二、核心功能模块
 
